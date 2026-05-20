@@ -141,7 +141,7 @@ export default function Hero() {
               {/* Photo */}
               <div className="relative w-72 h-[420px] lg:w-[340px] lg:h-[500px] overflow-hidden rounded-3xl">
                 <Image
-                  src="/images/nischal_photo.jpg"
+                  src="/images/nischal_photo.JPG"
                   alt="Nischal Mohan"
                   fill
                   priority
