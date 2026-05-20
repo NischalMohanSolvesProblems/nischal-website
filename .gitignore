@@ -36,8 +36,9 @@ yarn-error.log*
 next-env.d.ts
 
 # source assets (raw, not served)
-*.JPG
 nischal_photo.jpg.JPG
 
 # claude code dev tooling
 .claude/
+
+.vercel
